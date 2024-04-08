@@ -25,4 +25,4 @@ You will need your own secrets.yaml file.  It will need to define the following,
 * latitude
 * longitude
 
-These are all required in the [packages/device.base.yaml](/TomOSmith/esphome/main/packages/device.base.yaml) configuration.  If you're playing with this I assume you can figure out what you might want to change or remove.
+These are all required in the [packages/device.base.yaml](/TomOSmith/esphome/blob/main/packages/device.base.yaml) configuration.  If you're playing with this I assume you can figure out what you might want to change or remove.
